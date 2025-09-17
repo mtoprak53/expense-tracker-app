@@ -380,6 +380,7 @@ git reset --hard HEAD~1
 Bu temel komutlar Git kullanımı için yeterli olacaktır. Herhangi bir komutla ilgili daha detaylı bilgi isterseniz söyleyin!
 
 
+<<<<<<< HEAD
 Tabii! **`git merge`** komutunu ve ilişkili komutları detaylıca anlatayım.
 
 ## 🔀 Temel Merge (Birleştirme) Komutları
@@ -492,4 +493,7 @@ git push origin --delete feature-branch
 3. **Merge conflict'leri önlemek için sık sık rebase yapın**
 
 Merge işlemleri Git'te en önemli konulardan biridir. Özellikle büyük projelerde `--no-ff` flag'ini kullanmak geçmişi daha anlaşılır tutar.
+=======
+
+>>>>>>> railway-deployment-additions
 
